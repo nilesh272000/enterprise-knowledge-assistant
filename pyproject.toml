@@ -1,0 +1,33 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "enterprise-knowledge-assistant"
+version = "0.1.0"
+description = "PDF-based Retrieval Augmented Generation application"
+requires-python = ">=3.11"
+
+dependencies = [
+    "pymupdf",
+    "langchain-text-splitters",
+    "openai",
+    "python-dotenv",
+    "pinecone",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart"
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx"
+]
+
+
+[tool.setuptools.packages.find]
+where = ["src"]

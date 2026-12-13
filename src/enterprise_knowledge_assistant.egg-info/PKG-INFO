@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: enterprise-knowledge-assistant
+Version: 0.1.0
+Summary: PDF-based Retrieval Augmented Generation application
+Requires-Python: >=3.11
+Requires-Dist: pymupdf
+Requires-Dist: langchain-text-splitters
+Requires-Dist: openai
+Requires-Dist: python-dotenv
+Requires-Dist: pinecone
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: python-multipart
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: httpx; extra == "dev"

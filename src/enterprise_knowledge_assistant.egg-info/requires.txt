@@ -1,0 +1,12 @@
+pymupdf
+langchain-text-splitters
+openai
+python-dotenv
+pinecone
+fastapi
+uvicorn[standard]
+python-multipart
+
+[dev]
+pytest
+httpx
