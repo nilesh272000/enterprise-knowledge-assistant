@@ -134,3 +134,41 @@ Implemented semantic retrieval using Pinecone.
 ### Next Milestone
 
 GPT-based answer generation.
+
+## Milestone 7: GPT Answer Generation
+
+Implemented context-grounded answer generation.
+
+### Configuration
+
+- API: OpenAI Responses API
+- Model: gpt-6-luna
+- Maximum output tokens: 600
+
+### Implemented Features
+
+- Retrieved context construction
+- Source reference generation
+- System instructions
+- Grounded answer generation
+- Insufficient-context handling
+- Citation mapping
+- Invalid citation filtering
+- OpenAI client dependency injection
+- Unit tests using mocked API responses
+
+### Current Application Capability
+
+The application can:
+
+1. Extract PDF text.
+2. Generate text chunks.
+3. Generate embeddings.
+4. Store vectors in Pinecone.
+5. Retrieve relevant chunks.
+6. Generate answers using GPT.
+7. Return source-page references.
+
+### Next Milestone
+
+FastAPI integration.
