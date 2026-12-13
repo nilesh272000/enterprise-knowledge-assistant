@@ -4,5 +4,6 @@ Version: 0.1.0
 Summary: PDF-based Retrieval Augmented Generation application
 Requires-Python: >=3.11
 Requires-Dist: pymupdf
+Requires-Dist: langchain-text-splitters
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"

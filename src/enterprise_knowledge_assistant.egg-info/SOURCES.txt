@@ -7,3 +7,4 @@ src/enterprise_knowledge_assistant.egg-info/dependency_links.txt
 src/enterprise_knowledge_assistant.egg-info/requires.txt
 src/enterprise_knowledge_assistant.egg-info/top_level.txt
 src/enterprise_knowledge_assistant/ingestion/__init__.py
+src/enterprise_knowledge_assistant/ingestion/pdf_loader.py

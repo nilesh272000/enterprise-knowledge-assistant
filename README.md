@@ -28,3 +28,24 @@ Attention Is All You Need
 ## Project Status
 
 Project initialization.
+
+## Project Progress
+
+- [x] Git repository initialization
+- [x] Python environment setup
+- [x] PDF extraction using PyMuPDF
+- [x] Page-level metadata preservation
+- [x] Recursive document chunking
+
+## Current Chunking Configuration
+
+- Chunk size: 1000 characters
+- Chunk overlap: 150 characters
+- Length function: len
+- Separators: Paragraph, newline, space, character fallback
+- Start index: Enabled
+
+## Next Milestone
+
+OpenAI embedding generation using
+text-embedding-3-small.
