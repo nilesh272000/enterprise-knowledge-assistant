@@ -5,5 +5,7 @@ Summary: PDF-based Retrieval Augmented Generation application
 Requires-Python: >=3.11
 Requires-Dist: pymupdf
 Requires-Dist: langchain-text-splitters
+Requires-Dist: openai
+Requires-Dist: python-dotenv
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"

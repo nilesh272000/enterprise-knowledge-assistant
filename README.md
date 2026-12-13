@@ -49,3 +49,27 @@ Project initialization.
 
 OpenAI embedding generation using
 text-embedding-3-small.
+
+## Milestone 4: Embedding Generation
+
+Implemented OpenAI embedding generation.
+
+### Embedding Configuration
+
+- Model: text-embedding-3-small
+- Dimensions: 1536
+- Batch size: 100
+- API: OpenAI Embeddings API
+
+### Implementation
+
+- Reusable embedding module
+- Environment-based API configuration
+- Batch embedding generation
+- Embedding order preservation
+- Dimension validation
+- Unit tests using mocked API responses
+
+### Next Milestone
+
+Pinecone vector database integration.

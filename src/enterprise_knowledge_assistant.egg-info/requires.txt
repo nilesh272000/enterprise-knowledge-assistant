@@ -1,5 +1,7 @@
 pymupdf
 langchain-text-splitters
+openai
+python-dotenv
 
 [dev]
 pytest

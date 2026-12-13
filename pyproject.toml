@@ -9,7 +9,9 @@ description = "PDF-based Retrieval Augmented Generation application"
 requires-python = ">=3.11"
 dependencies = [
     "pymupdf",
-    "langchain-text-splitters"
+    "langchain-text-splitters",
+    "openai",
+    "python-dotenv"
 ]
 
 [project.optional-dependencies]
