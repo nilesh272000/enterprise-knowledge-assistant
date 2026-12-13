@@ -172,3 +172,39 @@ The application can:
 ### Next Milestone
 
 FastAPI integration.
+
+## Milestone 8: FastAPI Integration
+
+Exposed the complete RAG application through REST APIs.
+
+### API Endpoints
+
+| Method | Endpoint | Purpose |
+|--------|----------|---------|
+| GET | /health | Application health |
+| POST | /ingest | PDF document ingestion |
+| POST | /ask | RAG question answering |
+
+### Implemented Features
+
+- FastAPI application initialization
+- Service-layer architecture
+- Pydantic request validation
+- Pydantic response schemas
+- PDF file upload
+- Upload size validation
+- RAG ingestion integration
+- Semantic retrieval integration
+- GPT answer generation
+- HTTP exception handling
+- Application lifespan management
+- Swagger API documentation
+- API integration testing
+
+### Run Application
+
+python -m uvicorn enterprise_knowledge_assistant.main:app --reload
+
+### API Documentation
+
+http://127.0.0.1:8000/docs
