@@ -11,7 +11,8 @@ dependencies = [
     "pymupdf",
     "langchain-text-splitters",
     "openai",
-    "python-dotenv"
+    "python-dotenv",
+    "pinecone"
 ]
 
 [project.optional-dependencies]

@@ -2,6 +2,7 @@ pymupdf
 langchain-text-splitters
 openai
 python-dotenv
+pinecone
 
 [dev]
 pytest

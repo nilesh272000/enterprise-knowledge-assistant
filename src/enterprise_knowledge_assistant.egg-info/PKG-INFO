@@ -7,5 +7,6 @@ Requires-Dist: pymupdf
 Requires-Dist: langchain-text-splitters
 Requires-Dist: openai
 Requires-Dist: python-dotenv
+Requires-Dist: pinecone
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"
