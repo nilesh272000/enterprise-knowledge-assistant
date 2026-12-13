@@ -105,3 +105,32 @@ attention-is-all-you-need
 ### Next Milestone
 
 Semantic retrieval implementation.
+
+## Milestone 6: Semantic Retrieval
+
+Implemented semantic retrieval using Pinecone.
+
+### Retrieval Configuration
+
+- Embedding model: text-embedding-3-small
+- Embedding dimensions: 1536
+- Vector database: Pinecone
+- Similarity metric: cosine
+- Namespace: attention-is-all-you-need
+- Default top_k: 3
+
+### Implemented Features
+
+- User question validation
+- Query embedding generation
+- Pinecone dense vector search
+- Top-k retrieval
+- Similarity score extraction
+- Source and page metadata preservation
+- Structured retrieval results
+- Empty-result handling
+- Unit tests using mocked dependencies
+
+### Next Milestone
+
+GPT-based answer generation.
